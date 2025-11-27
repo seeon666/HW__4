@@ -1294,3 +1294,34 @@ LogConfig: Setting CVar [[r.setres:1280x720]]
 [2025.11.27-17.23.19:044][109]AssetCheck: New page: Asset Save: FirstLvl
 [2025.11.27-17.23.19:044][109]LogContentValidation: Display: Validating World /Game/FirstLvl.FirstLvl
 [2025.11.27-17.23.30:582][795]LogSlate: Window 'Source Control Login' being destroyed
+[2025.11.27-17.30.33:579][263]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/FirstLvl" FILE="../../../../../../UE_Project/HW__4/Content/FirstLvl.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2025.11.27-17.30.33:591][263]LogUObjectHash: Compacting FUObjectHashTables data took   0.64ms
+[2025.11.27-17.30.33:600][263]LogSavePackage: Moving '../../../../../../UE_Project/HW__4/Saved/FirstLvlAAC0CBB14573B03C11589A83951DB2F0.tmp' to '../../../../../../UE_Project/HW__4/Content/FirstLvl.umap'
+[2025.11.27-17.30.33:614][263]AssetCheck: New page: Asset Save: FirstLvl
+[2025.11.27-17.30.33:614][263]LogContentValidation: Display: Validating World /Game/FirstLvl.FirstLvl
+[2025.11.27-17.30.34:363][304]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/FirstLvl" FILE="../../../../../../UE_Project/HW__4/Content/FirstLvl.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2025.11.27-17.30.34:374][304]LogUObjectHash: Compacting FUObjectHashTables data took   0.36ms
+[2025.11.27-17.30.34:380][304]LogSavePackage: Moving '../../../../../../UE_Project/HW__4/Saved/FirstLvl4D9F5CFD4BCBEFE26E68698712D651FD.tmp' to '../../../../../../UE_Project/HW__4/Content/FirstLvl.umap'
+[2025.11.27-17.30.34:393][304]AssetCheck: New page: Asset Save: FirstLvl
+[2025.11.27-17.30.34:393][304]LogContentValidation: Display: Validating World /Game/FirstLvl.FirstLvl
+[2025.11.27-17.30.37:496][490]LogUObjectHash: Compacting FUObjectHashTables data took   0.34ms
+[2025.11.27-17.30.37:585][490]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/bp_second_actor" FILE="../../../../../../UE_Project/HW__4/Content/bp_second_actor.uasset" SILENT=true
+[2025.11.27-17.30.37:590][490]LogSavePackage: Moving '../../../../../../UE_Project/HW__4/Saved/bp_second_actorBA7AF04B4D11A1778263B5AD13CF5A04.tmp' to '../../../../../../UE_Project/HW__4/Content/bp_second_actor.uasset'
+[2025.11.27-17.30.37:693][490]AssetCheck: New page: Asset Save: bp_second_actor
+[2025.11.27-17.30.37:693][490]LogContentValidation: Display: Validating Blueprint /Game/bp_second_actor.bp_second_actor
+[2025.11.27-17.30.42:952][801]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/FirstLvl" FILE="../../../../../../UE_Project/HW__4/Content/FirstLvl.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2025.11.27-17.30.42:962][801]LogUObjectHash: Compacting FUObjectHashTables data took   1.48ms
+[2025.11.27-17.30.42:969][801]LogSavePackage: Moving '../../../../../../UE_Project/HW__4/Saved/FirstLvl77DF48094137C5B738C48C9A50B79534.tmp' to '../../../../../../UE_Project/HW__4/Content/FirstLvl.umap'
+[2025.11.27-17.30.42:980][801]AssetCheck: New page: Asset Save: FirstLvl
+[2025.11.27-17.30.42:980][801]LogContentValidation: Display: Validating World /Game/FirstLvl.FirstLvl
+[2025.11.27-17.30.45:601][954]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/FirstLvl" FILE="../../../../../../UE_Project/HW__4/Content/FirstLvl.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2025.11.27-17.30.45:611][954]LogUObjectHash: Compacting FUObjectHashTables data took   0.35ms
+[2025.11.27-17.30.45:618][954]LogSavePackage: Moving '../../../../../../UE_Project/HW__4/Saved/FirstLvl581A82C242EF584F9083E19565D7547F.tmp' to '../../../../../../UE_Project/HW__4/Content/FirstLvl.umap'
+[2025.11.27-17.30.45:630][954]AssetCheck: New page: Asset Save: FirstLvl
+[2025.11.27-17.30.45:630][954]LogContentValidation: Display: Validating World /Game/FirstLvl.FirstLvl
+[2025.11.27-17.30.49:539][184]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/FirstLvl" FILE="../../../../../../UE_Project/HW__4/Content/FirstLvl.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2025.11.27-17.30.49:548][184]LogUObjectHash: Compacting FUObjectHashTables data took   0.39ms
+[2025.11.27-17.30.49:555][184]LogSavePackage: Moving '../../../../../../UE_Project/HW__4/Saved/FirstLvlE4CC33894C891619328D2ABC1291EB37.tmp' to '../../../../../../UE_Project/HW__4/Content/FirstLvl.umap'
+[2025.11.27-17.30.49:558][184]LogFileHelpers: Saving map 'FirstLvl' took 0.020
+[2025.11.27-17.30.49:566][184]AssetCheck: New page: Asset Save: FirstLvl
+[2025.11.27-17.30.49:566][184]LogContentValidation: Display: Validating World /Game/FirstLvl.FirstLvl
