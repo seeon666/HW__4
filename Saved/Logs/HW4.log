@@ -1325,3 +1325,20 @@ LogConfig: Setting CVar [[r.setres:1280x720]]
 [2025.11.27-17.30.49:558][184]LogFileHelpers: Saving map 'FirstLvl' took 0.020
 [2025.11.27-17.30.49:566][184]AssetCheck: New page: Asset Save: FirstLvl
 [2025.11.27-17.30.49:566][184]LogContentValidation: Display: Validating World /Game/FirstLvl.FirstLvl
+[2025.11.27-17.31.17:247][306]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2025.11.27-17.31.17:247][306]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2025.11.27-17.31.22:801][628]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/FirstLvl" FILE="../../../../../../UE_Project/HW__4/Content/FirstLvl.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2025.11.27-17.31.22:811][628]LogUObjectHash: Compacting FUObjectHashTables data took   0.57ms
+[2025.11.27-17.31.22:819][628]LogSavePackage: Moving '../../../../../../UE_Project/HW__4/Saved/FirstLvlF7C38B0E44EE877623A9E7BE180D86FB.tmp' to '../../../../../../UE_Project/HW__4/Content/FirstLvl.umap'
+[2025.11.27-17.31.22:830][628]AssetCheck: New page: Asset Save: FirstLvl
+[2025.11.27-17.31.22:830][628]LogContentValidation: Display: Validating World /Game/FirstLvl.FirstLvl
+[2025.11.27-17.31.27:466][781]LogSlate: Window 'Save Level As' being destroyed
+[2025.11.27-17.31.32:787][ 99]LogUObjectHash: Compacting FUObjectHashTables data took   1.04ms
+[2025.11.27-17.31.34:129][175]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/bp_second_actor" FILE="../../../../../../UE_Project/HW__4/Content/bp_second_actor.uasset" SILENT=true
+[2025.11.27-17.31.34:132][175]LogSavePackage: Moving '../../../../../../UE_Project/HW__4/Saved/bp_second_actor404CC00C4BCEFC698465C1A478DADBD0.tmp' to '../../../../../../UE_Project/HW__4/Content/bp_second_actor.uasset'
+[2025.11.27-17.31.34:143][175]AssetCheck: New page: Asset Save: bp_second_actor
+[2025.11.27-17.31.34:143][175]LogContentValidation: Display: Validating Blueprint /Game/bp_second_actor.bp_second_actor
+[2025.11.27-17.31.43:540][383]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/bp_second_actor" FILE="../../../../../../UE_Project/HW__4/Content/bp_second_actor.uasset" SILENT=true
+[2025.11.27-17.31.43:542][383]LogSavePackage: Moving '../../../../../../UE_Project/HW__4/Saved/bp_second_actorE96C1535413D7628C33EC18B3087DDB6.tmp' to '../../../../../../UE_Project/HW__4/Content/bp_second_actor.uasset'
+[2025.11.27-17.31.43:552][383]AssetCheck: New page: Asset Save: bp_second_actor
+[2025.11.27-17.31.43:554][383]LogContentValidation: Display: Validating Blueprint /Game/bp_second_actor.bp_second_actor
